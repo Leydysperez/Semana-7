@@ -1,0 +1,11 @@
+Ejemplo 1:
+{
+  "tipo": "servicio de agua ",
+  "descripcion": " el servio de gua es intermitente"
+}
+
+Ejemplo 2:
+{
+  "tipo": "residuo",
+  "descripcion": "  los residuo son potencial de ser aprovechados"
+}

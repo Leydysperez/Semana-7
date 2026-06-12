@@ -1,0 +1,4 @@
+Al enviar un reporte con POST, este se guarda en el arreglo reportes
+. Luego, al consultar la ruta GET /reportes, se muestran todos los
+ reportes registrados con su id, tipo y descripción. Los datos solo
+  se conservan mientras el servidor esté ejecutándose.
